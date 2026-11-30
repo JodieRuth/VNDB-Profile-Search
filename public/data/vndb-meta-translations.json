@@ -33090,6 +33090,51 @@
       "zh": "",
       "ja": "",
       "enEncoded": true
+    },
+    "4148": {
+      "vndbId": "g4148",
+      "category": "cont",
+      "sexual": false,
+      "en": "WW93YW11c2hpIFBlZGFs",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "4214": {
+      "vndbId": "g4214",
+      "category": "cont",
+      "sexual": false,
+      "en": "QmVhcnM=",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "4216": {
+      "vndbId": "g4216",
+      "category": "cont",
+      "sexual": false,
+      "en": "V29sdmVz",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "4231": {
+      "vndbId": "g4231",
+      "category": "cont",
+      "sexual": false,
+      "en": "VHVscGE=",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "4245": {
+      "vndbId": "g4245",
+      "category": "cont",
+      "sexual": false,
+      "en": "TWFtbWFscw==",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
     }
   },
   "traits": {
@@ -69683,6 +69728,24 @@
       "group": 37,
       "sexual": false,
       "en": "U3RyYXBsZXNzIEJpa2luaQ==",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "4221": {
+      "vndbId": "i4221",
+      "group": 39,
+      "sexual": false,
+      "en": "RmxpcnR5",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "4303": {
+      "vndbId": "i4303",
+      "group": 39,
+      "sexual": false,
+      "en": "TGliZXJhbA==",
       "zh": "",
       "ja": "",
       "enEncoded": true

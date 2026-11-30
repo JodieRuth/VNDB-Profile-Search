@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-23T14:00:39.697Z",
-  "buildDateUtc8": "2026-11-23 22:00:39",
-  "dataPath": "https://raw.githubusercontent.com/JodieRuth/VNDB-Profile-Search/data-latest/public/data/vndb-prototype.599fdbd0e766af90.json.gz",
-  "sha256": "599fdbd0e766af90bacb29a9d0c4cf9069eff0522cf6224966826bed4e2fa7b0",
-  "size": 60697024,
+  "generatedAt": "2026-11-30T14:54:04.441Z",
+  "buildDateUtc8": "2026-11-30 22:54:04",
+  "dataPath": "https://raw.githubusercontent.com/JodieRuth/VNDB-Profile-Search/data-latest/public/data/vndb-prototype.cb9c0f0123907c4e.json.gz",
+  "sha256": "cb9c0f0123907c4e93b52fb3ab09987f188a411aa91bf95b1821cc81e09e0a4c",
+  "size": 60822888,
   "source": {
     "name": "VNDB.org database dump",
     "url": "https://vndb.org/d14"
@@ -41,11 +41,11 @@
     }
   },
   "stats": {
-    "vns": 68308,
-    "characters": 174319,
-    "tags": 3015,
-    "traits": 3328,
+    "vns": 68484,
+    "characters": 174707,
+    "tags": 3020,
+    "traits": 3330,
     "blockedTags": 1342,
-    "producers": 31033
+    "producers": 31153
   }
 }
