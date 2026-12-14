@@ -13735,6 +13735,15 @@
       "zhEncoded": true,
       "jaEncoded": true
     },
+    "1403": {
+      "vndbId": "g1403",
+      "category": "tech",
+      "sexual": false,
+      "en": "TXVsdGlwbGUgRW5kaW5nIFNvbmdz",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
     "1404": {
       "vndbId": "g1404",
       "category": "cont",
@@ -33124,15 +33133,6 @@
       "zh": "",
       "ja": "",
       "enEncoded": true
-    },
-    "1403": {
-      "vndbId": "g1403",
-      "category": "tech",
-      "sexual": false,
-      "en": "TXVsdGlwbGUgRW5kaW5nIFNvbmdz",
-      "zh": "",
-      "ja": "",
-      "enEncoded": true
     }
   },
   "traits": {
@@ -38647,17 +38647,6 @@
       "zhEncoded": true,
       "jaEncoded": true
     },
-    "511": {
-      "vndbId": "i511",
-      "group": 40,
-      "sexual": false,
-      "en": "V2luZCBJbnN0cnVtZW50cw==",
-      "zh": "566h5LmQ5Zmo",
-      "ja": "566h5qW95Zmo",
-      "enEncoded": true,
-      "zhEncoded": true,
-      "jaEncoded": true
-    },
     "512": {
       "vndbId": "i512",
       "group": 40,
@@ -39402,17 +39391,6 @@
       "en": "VmlvbGluaXN0",
       "zh": "5bCP5o+Q55C05omL",
       "ja": "44O044Kh44Kk44Kq44Oq44OL44K544OI",
-      "enEncoded": true,
-      "zhEncoded": true,
-      "jaEncoded": true
-    },
-    "582": {
-      "vndbId": "i582",
-      "group": 40,
-      "sexual": false,
-      "en": "U3RyaW5nIEluc3RydW1lbnRz",
-      "zh": "5bym5LmQ5Zmo",
-      "ja": "5bym5qW95Zmo",
       "enEncoded": true,
       "zhEncoded": true,
       "jaEncoded": true
@@ -51253,6 +51231,15 @@
       "zhEncoded": true,
       "jaEncoded": true
     },
+    "1761": {
+      "vndbId": "i1761",
+      "group": 42,
+      "sexual": false,
+      "en": "RXN0cm91cyBDeWNsZQ==",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
     "1762": {
       "vndbId": "i1762",
       "group": 40,
@@ -55047,6 +55034,15 @@
       "enEncoded": true,
       "zhEncoded": true,
       "jaEncoded": true
+    },
+    "2178": {
+      "vndbId": "i2178",
+      "group": 40,
+      "sexual": false,
+      "en": "Um91bmluc2Vp",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
     },
     "2182": {
       "vndbId": "i2182",
@@ -69708,42 +69704,6 @@
       "ja": "",
       "enEncoded": true
     },
-    "4276": {
-      "vndbId": "i4276",
-      "group": 37,
-      "sexual": false,
-      "en": "U3RyYXBsZXNzIEJpa2luaQ==",
-      "zh": "",
-      "ja": "",
-      "enEncoded": true
-    },
-    "4303": {
-      "vndbId": "i4303",
-      "group": 39,
-      "sexual": false,
-      "en": "TGliZXJhbA==",
-      "zh": "",
-      "ja": "",
-      "enEncoded": true
-    },
-    "1761": {
-      "vndbId": "i1761",
-      "group": 42,
-      "sexual": false,
-      "en": "RXN0cm91cyBDeWNsZQ==",
-      "zh": "",
-      "ja": "",
-      "enEncoded": true
-    },
-    "2178": {
-      "vndbId": "i2178",
-      "group": 40,
-      "sexual": false,
-      "en": "Um91bmluc2Vp",
-      "zh": "",
-      "ja": "",
-      "enEncoded": true
-    },
     "4222": {
       "vndbId": "i4222",
       "group": 37,
@@ -69798,11 +69758,47 @@
       "ja": "",
       "enEncoded": true
     },
+    "4276": {
+      "vndbId": "i4276",
+      "group": 37,
+      "sexual": false,
+      "en": "U3RyYXBsZXNzIEJpa2luaQ==",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
     "4292": {
       "vndbId": "i4292",
       "group": 43,
       "sexual": true,
       "en": "U2V4IHdpdGggYSBQcmVnbmFudCBJbmRpdmlkdWFs",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "4303": {
+      "vndbId": "i4303",
+      "group": 39,
+      "sexual": false,
+      "en": "TGliZXJhbA==",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "511": {
+      "vndbId": "i511",
+      "group": 40,
+      "sexual": false,
+      "en": "V2luZCBJbnN0cnVtZW50IFBsYXllcg==",
+      "zh": "",
+      "ja": "",
+      "enEncoded": true
+    },
+    "582": {
+      "vndbId": "i582",
+      "group": 40,
+      "sexual": false,
+      "en": "U3RyaW5nIEluc3RydW1lbnQgUGxheWVy",
       "zh": "",
       "ja": "",
       "enEncoded": true
